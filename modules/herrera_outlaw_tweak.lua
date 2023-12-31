@@ -16,7 +16,7 @@ function HerreraOutlawGTSHandlingTweaksE1.new(FinalDriveMultToSet, MaxTorqueMult
 	MaxBrakingTorqueFront=2400*BrakingTorqueMult
 	MaxBrakingTorqueBack=3400*BrakingTorqueMult
 	
-	airResistanceFactor = 1.5
+	airResistanceFactor = 1.4
 	TurningRollFactor = 1.0
 	TotalMass = 1895
 	
@@ -50,43 +50,43 @@ function HerreraOutlawGTSHandlingTweaksE1.new(FinalDriveMultToSet, MaxTorqueMult
 	--setting '1' cuz there is gear 0
 	gearsTorqueMult[1] = 1
 	gearsMinSpeed[1] = 0*FinalDriveMultToSet
-	gearsMaxSpeed[1] = 14*FinalDriveMultToSet
+	gearsMaxSpeed[1] = 16*FinalDriveMultToSet
 	gearsMinRPM[1] = 700
 	gearsMaxRPM[1] = 6400
 	
 	gearsTorqueMult[2] = 0.75
-	gearsMinSpeed[2] = 13*FinalDriveMultToSet
-	gearsMaxSpeed[2] = 21*FinalDriveMultToSet
+	gearsMinSpeed[2] = 15.5*FinalDriveMultToSet
+	gearsMaxSpeed[2] = 24*FinalDriveMultToSet
 	gearsMinRPM[2] = 3300
 	gearsMaxRPM[2] = 6400
 	
-	gearsTorqueMult[3] = 0.48
-	gearsMinSpeed[3] = 20*FinalDriveMultToSet
-	gearsMaxSpeed[3] = 27*FinalDriveMultToSet
+	gearsTorqueMult[3] = 0.45
+	gearsMinSpeed[3] = 23*FinalDriveMultToSet
+	gearsMaxSpeed[3] = 32*FinalDriveMultToSet
 	gearsMinRPM[3] = 3400
 	gearsMaxRPM[3] = 6400
 	
 	gearsTorqueMult[4] = 0.34
-	gearsMinSpeed[4] = 26*FinalDriveMultToSet
-	gearsMaxSpeed[4] = 32*FinalDriveMultToSet
+	gearsMinSpeed[4] = 31*FinalDriveMultToSet
+	gearsMaxSpeed[4] = 38*FinalDriveMultToSet
 	gearsMinRPM[4] = 3500
 	gearsMaxRPM[4] = 6400
 	
 	gearsTorqueMult[5] = 0.30
-	gearsMinSpeed[5] = 31*FinalDriveMultToSet
-	gearsMaxSpeed[5] = 35.3*FinalDriveMultToSet
+	gearsMinSpeed[5] = 37*FinalDriveMultToSet
+	gearsMaxSpeed[5] = 44*FinalDriveMultToSet
 	gearsMinRPM[5] = 3700
 	gearsMaxRPM[5] = 6200
 	
 	gearsTorqueMult[6] = 0.27
-	gearsMinSpeed[6] = 33.5*FinalDriveMultToSet
-	gearsMaxSpeed[6] = 38*FinalDriveMultToSet
+	gearsMinSpeed[6] = 43*FinalDriveMultToSet
+	gearsMaxSpeed[6] = 50*FinalDriveMultToSet
 	gearsMinRPM[6] = 3900
 	gearsMaxRPM[6] = 6000
 	
 	gearsTorqueMult[7] = 0.25
-	gearsMinSpeed[7] = 35.5*FinalDriveMultToSet
-	gearsMaxSpeed[7] = 45.5*FinalDriveMultToSet
+	gearsMinSpeed[7] = 48*FinalDriveMultToSet
+	gearsMaxSpeed[7] = 54*FinalDriveMultToSet
 	gearsMinRPM[7] = 4000
 	gearsMaxRPM[7] = 7100
 	
