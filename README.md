@@ -1,8 +1,12 @@
 
-# An extension to the [Cyber Vehicles Overhaul](https://www.nexusmods.com/cyberpunk2077/mods/3016) mod by Erok </br>
+# An extension to the [Cyber Vehicles Overhaul](https://www.nexusmods.com/cyberpunk2077/mods/3016) mod by Erok 
+This was initially made when the original mod didn't support Phantom Liberty and 2.1 vehicles, as well as to experiment with game modding further. 
+Has since been abandoned as the mod now natively supports these vehicles
 
+</br>
 
-## Using [Accurate Speedometer](https://www.nexusmods.com/cyberpunk2077/mods/5387) mod is recommended so that the tuned speeds are more realistic. Although NPCs will still drive at "40mph" (or an adjusted realistic ~25mph). </br>
+### Accurate Speedometer
+Using [Accurate Speedometer](https://www.nexusmods.com/cyberpunk2077/mods/5387) mod is recommended so that the tuned speeds are more realistic. Although NPCs will still drive at "40mph" (or an adjusted realistic ~25mph). </br>
 
 ### Notes
 Cyber Engine Tweaks vehicle system [documentation](https://wiki.redmodding.org/cyber-engine-tweaks/functions/systems/vehiclesystem) \
